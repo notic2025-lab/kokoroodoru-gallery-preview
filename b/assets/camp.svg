@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 235" fill="none" stroke="#466956" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="fir">
+      <path fill="currentColor" d="M0-135Q-9-102-22-86L-12-89Q-21-66-34-53L-16-58Q-25-37-43-21Q-7-13 41-21Q21-43 16-58L33-53Q23-65 12-89L21-86Q9-103 0-135Z"/>
+      <path d="M0 0v-100M-10-80 0-68l10-11M-18-58 0-41l16-17M-19-39 0-24l21-18"/>
+    </g>
+    <g id="sprig">
+      <path d="M0 0q-3-12-11-13Q-10-4 0 0Zm1 0q8-13 14-11Q13-4 1 0Z" fill="#9eb390"/>
+    </g>
+  </defs>
+  <circle cx="191" cy="82" r="34" fill="#f1c370" stroke="none"/>
+  <path d="M71 120q72-60 110-38l74 45 79 69H0V87Z" fill="#e2ebdb" stroke="none"/>
+  <path d="M57 149q80-44 128-36t81-22q23-10 45 2t57 61l80 53H0V115Z" fill="#d3e2cd" stroke="none"/>
+  <path d="M294 108q72-13 152 96M311 123q50-2 125 81M331 138q47 12 91 65M350 157q26 10 51 45" stroke="#bdcfb5" stroke-width="1.2"/>
+  <path fill="#e4eada" stroke="none" d="M0 125Q126 110 206 164T462 201l28 34H0Z"/>
+  <path d="M0 188Q95 167 224 188t223 17c28 2 37 14 43 30H0Z" fill="#c4d6bd" stroke="none"/>
+  <path d="M241 47q8-2 13 7 2-10 12-11m-34-12q6-1 9 5 2-6 9-7m47 36q6-2 10 5 1-7 10-8"/>
+  <use href="#fir" color="#91ad8f" transform="translate(38 178) scale(1.21)"/>
+  <use href="#fir" color="#faf8ef" transform="translate(90 186) scale(.88)"/>
+  <use href="#fir" color="#adc2a1" transform="translate(128 193) scale(.55)"/>
+  <use href="#fir" color="#f8f5ea" transform="translate(335 203) scale(.58)"/>
+  <use href="#fir" color="#99b399" transform="translate(371 211) scale(.42)"/>
+  <path d="M108 111q65 47 125-10m0 7q65 44 110 14m-1-5v83"/>
+  <path fill="#ebb559" d="m126 121 13 4-11 11Zm36 5 14-1-6 14Zm39-5 13-7-2 15Zm77 9 14 3-9 12Zm39 3 14-5-4 14Z" stroke="none"/>
+  <path fill="#fdf6df" d="m154 199 70-93 47 9 59 86-86 9Z"/>
+  <path fill="#eebf6f" d="m224 106 47 9 59 86-86 9Z"/>
+  <path d="m221 98 3 8 8-10m36 13 3 6 5-6m-112 76-24 13m179-14 23 15m-102-12 15 22"/>
+  <path fill="#6c8d71" d="m174 201 48-74 6 81Z"/>
+  <path fill="#fff5d9" d="m174 201 34-43 14-31Zm48-74-3 44 9 37Z"/>
+  <path d="M261 127q24 46 47 67m-9 1-18-27M63 190l48-4m172 30 41-4m-229 5q25-5 53-2m-90-3 13-2m267 12h9m42-9h19"/>
+  <use href="#sprig" transform="translate(135 204)"/>
+  <use href="#sprig" transform="translate(35 206) scale(1.4)"/>
+  <use href="#sprig" transform="translate(352 211) scale(.7)"/>
+</svg>
